@@ -22,8 +22,8 @@
 </head>
 <body>
     <!-- header section -->
-     <header class="container mx-auto border-2 bg-[#1A0B2E] ">
-        <div class="flex justify-between items-center  grid-cols-2 md:grid-cols-3">
+     <header class="container mx-auto  bg-[#1A0B2E] ">
+        <div class="flex justify-between items-center  grid-cols-2 md:grid-cols-3 lg:grid-cols-4 ">
             <h2 class="text-[#FFFFFF] ml-20 py-3">Tech <span class="text-[#ffffff] bg-gradient-to-r from-[#F7E93F] via-[#FB09B4] to-[#9100F8] bg-clip-text text-transparent ">Wave</span></h2>
             <ul class="flex gap-[20px]">
                 <li class="font-medium text-[16px] text-[#FFFFFF]"><a href="">About</a></li>
@@ -150,7 +150,7 @@
              <div class="text-center  ">
                 <h2 class="font-bold text-[48px] text-[#FFFFFF]">Meet The Host</h2>
              </div>
-            <div class=" bg-[#351165] mr-30 flex items-center gap-5 pl-10 rounded-2xl mt-10  ">
+            <div class=" bg-[#351165] mr-30 flex flex-col md:flex-row items-center gap-5 pl-10 rounded-2xl mt-10  ">
                 <img src="./images/host.png" alt="" class="pt-10 pb-8">
                <div class="">
                  <h2 class="font-bold text-[32px] text-[#FFFFFF]">Alex Kumar</h2>
@@ -168,11 +168,13 @@
             </div>
      </main>
      <!-- footer scetion -->
-      <footer  class="container mx-auto grid-cols-1 md:grid-cols-2 "style="background-image: url('images/footer-bg.png');">
-            <div class="container mx-auto pb-20 grid-cols-2 md:grid-cols-4 ">
+      <footer  class="container mx-auto "style="background-image: url('images/footer-bg.png');">
+            <div class="container mx-auto pb-20  grid-cols-2 md:grid-cols-4 ">
             <div class="text-center pt-30   ">
-                 <h2 class="text-[#FFFFFF] ml-20 py-3 text-[50px]">Tech<span class="text-[#ffffff] bg-gradient-to-r from-[#F7E93F] via-[#FB09B4] to-[#9100F8] bg-clip-text text-transparent text-[50px] ">Wave</span></h2>
-                <div class="flex gap-10 pl-15 items-center justify-center  ">
+               <div>
+                  <h2 class="text-[#FFFFFF] ml-20 py-3 text-[50px]">Tech<span class="text-[#ffffff] bg-gradient-to-r from-[#F7E93F] via-[#FB09B4] to-[#9100F8] bg-clip-text text-transparent text-[50px] ">Wave</span></h2>
+               </div>
+                <div class="flex  flex-col md:flex-row gap-10 pl-15 items-center justify-center  ">
                      <div class="flex gap-3 font-semibold text-[16px] text-[#FFFFFF]">
                          <img src="./images/spotify.png" alt="">
                     <h2>spotify</h2>
